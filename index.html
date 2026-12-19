@@ -1,0 +1,421 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>InstaTikHub - TikTok & Instagram Video Tools</title>
+
+  <meta name="description" content="InstaTikHub helps users preview supported TikTok and Instagram posts and manage authorized video downloads.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav class="navbar">
+    <div class="logo">
+      <span class="logo-icon">↓</span>
+      <span>InstaTikHub</span>
+    </div>
+
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#tiktok">TikTok</a>
+      <a href="#instagram">Instagram</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <a href="#downloader" class="install-btn">Get Started</a>
+  </nav>
+
+  <main>
+
+    <!-- HERO / DOWNLOADER -->
+
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <h1>TikTok & Instagram Video Tools</h1>
+
+        <p>Preview supported posts and manage authorized video downloads.</p>
+
+        <!-- PLATFORM TABS -->
+
+        <div class="platform-tabs">
+
+          <button class="tab active" data-platform="tiktok">
+            TikTok
+          </button>
+
+          <button class="tab" data-platform="instagram">
+            Instagram
+          </button>
+
+        </div>
+
+        <!-- LINK INPUT -->
+
+        <div class="download-box" id="downloader">
+
+          <input
+            type="url"
+            id="videoUrl"
+            placeholder="Paste TikTok video link here..."
+            autocomplete="url"
+          >
+
+          <button class="paste-btn" id="pasteBtn" type="button">
+            Paste
+          </button>
+
+          <button class="download-btn" id="downloadBtn" type="button">
+            Get Video
+          </button>
+
+        </div>
+
+        <p class="message" id="message" aria-live="polite">
+          Paste a supported video link to get started.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- VIDEO PREVIEW -->
+
+    <section class="content" id="previewSection">
+
+      <div class="intro">
+        <h2>Video Preview</h2>
+        <p>Preview supported public posts when official embedding is available.</p>
+      </div>
+
+      <div class="upload-panel">
+
+        <div id="socialPreview" class="social-preview">
+
+          <p>
+            Your video preview will appear here after a supported link is checked.
+          </p>
+
+        </div>
+
+        <!-- OFFICIAL DOWNLOAD OPTIONS -->
+
+        <div id="downloadOptions" class="video-options" hidden>
+
+          <h3>Official Video Options</h3>
+
+          <p>
+            Open the original post to check whether the platform
+            allows downloading or saving this video.
+          </p>
+
+          <a
+            id="openOriginalPost"
+            class="download-btn"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open Original Post
+          </a>
+
+          <p class="message">
+            Download availability depends on the creator's permissions
+            and the platform's settings.
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PLATFORM INFORMATION -->
+
+    <section class="content" id="tiktok">
+
+      <div class="intro">
+
+        <h2>Welcome to InstaTikHub</h2>
+
+        <p>
+          A simple workspace for supported TikTok and Instagram video links.
+        </p>
+
+      </div>
+
+      <div class="cards">
+
+        <article class="card" id="instagram">
+
+          <div class="card-icon instagram-icon">◎</div>
+
+          <h3>Instagram Tools</h3>
+
+          <p>
+            Preview supported Instagram posts and manage
+            videos you own or have permission to download.
+          </p>
+
+        </article>
+
+        <article class="card" id="tiktok-tools">
+
+          <div class="card-icon tiktok-icon">♪</div>
+
+          <h3>TikTok Tools</h3>
+
+          <p>
+            Preview supported TikTok posts and manage
+            authorized video downloads.
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- OWN VIDEO UPLOAD -->
+
+      <div class="upload-panel" id="upload">
+
+        <h2>Preview Your Own Video</h2>
+
+        <p>Select a video file from your computer.</p>
+
+        <input
+          type="file"
+          id="videoFile"
+          accept="video/*"
+        >
+
+        <video
+          id="preview"
+          controls
+          hidden
+        ></video>
+
+        <div class="video-options">
+
+          <label for="qualitySelect">
+            Video Quality
+          </label>
+
+          <select id="qualitySelect">
+
+            <option value="original">
+              Original Quality
+            </option>
+
+          </select>
+
+        </div>
+
+        <a
+          id="saveVideo"
+          class="download-btn"
+          hidden
+          download="my-video"
+        >
+          Save My Video
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- HOW IT WORKS -->
+
+    <section class="content info-section" id="how-it-works">
+
+      <div class="intro">
+
+        <h2>How It Works</h2>
+
+        <p>Get started in three simple steps.</p>
+
+      </div>
+
+      <div class="cards">
+
+        <article class="card">
+
+          <div class="card-icon tiktok-icon">1</div>
+
+          <h3>Choose Platform</h3>
+
+          <p>Select TikTok or Instagram.</p>
+
+        </article>
+
+        <article class="card">
+
+          <div class="card-icon instagram-icon">2</div>
+
+          <h3>Paste Video Link</h3>
+
+          <p>Enter a supported public video link.</p>
+
+        </article>
+
+        <article class="card">
+
+          <div class="card-icon tiktok-icon">3</div>
+
+          <h3>Preview and Save</h3>
+
+          <p>
+            Preview supported content and access available
+            authorized download options.
+          </p>
+
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ABOUT -->
+
+    <section class="content info-section" id="about">
+
+      <div class="intro">
+
+        <h2>About InstaTikHub</h2>
+
+        <p>
+          InstaTikHub is an independent project designed
+          to help users preview supported social media posts
+          and manage authorized video files.
+        </p>
+
+        <p>
+          Our goal is to provide a simple and user-friendly
+          video tools experience.
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- FAQ -->
+
+    <section class="content info-section" id="faq">
+
+      <div class="intro">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>Find answers to common questions.</p>
+
+      </div>
+
+      <div class="faq-list">
+
+        <details class="faq-item">
+
+          <summary>What is InstaTikHub?</summary>
+
+          <p>
+            InstaTikHub is a website for previewing supported
+            social media posts and managing authorized video files.
+          </p>
+
+        </details>
+
+        <details class="faq-item">
+
+          <summary>Does it support TikTok and Instagram?</summary>
+
+          <p>
+            Yes. The website accepts supported TikTok and Instagram links.
+            Official previews depend on post availability and platform settings.
+          </p>
+
+        </details>
+
+        <details class="faq-item">
+
+          <summary>Can I download videos?</summary>
+
+          <p>
+            Authorized download functionality requires a connected
+            provider that permits the requested download.
+          </p>
+
+        </details>
+
+        <details class="faq-item">
+
+          <summary>Can I download without a watermark?</summary>
+
+          <p>
+            This option can only be provided for videos you own
+            or have permission to edit and download without attribution.
+          </p>
+
+        </details>
+
+        <details class="faq-item">
+
+          <summary>Can I upload my own videos?</summary>
+
+          <p>
+            Yes. You can select a video from your computer,
+            preview it and save the original file.
+          </p>
+
+        </details>
+
+        <details class="faq-item">
+
+          <summary>Why is my video preview not showing?</summary>
+
+          <p>
+            Some posts do not allow embedding. Private, restricted
+            or unsupported posts may not display.
+          </p>
+
+        </details>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>© 2026 InstaTikHub. All rights reserved.</p>
+
+    <div class="footer-links">
+
+      <a href="#home">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+
+    </div>
+
+    <p class="footer-note">
+      Use content you own or have permission to use.
+      Instagram and TikTok are trademarks of their respective owners.
+      InstaTikHub is an independent project.
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
